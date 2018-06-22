@@ -10,7 +10,8 @@
 
    ### 实时推送
       获取formid --》组合模版发送数据 --》调用推送api
-      获取formid 需要借助小程序的form表单提交 form 开启 report-submit="true" 绑定 bindsubmit 触发方法，表单的提交采用form中的 button 触发 
+      获取formid 需要借助小程序的form表单提交 form 开启 report-submit="true" 
+      绑定 bindsubmit 触发方法，表单的提交采用form中的 button 触发 
      代码如下>
       `<form bindsubmit="formSubmit" report-submit="true">
            <button formType="submit">Submit</button>
